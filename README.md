@@ -1,18 +1,21 @@
-## Lydia Meftah — Data Engineer / Applied AI
+## Lydia Meftah — IA appliquée & automatisation
 
-Je construis des solutions data de bout en bout : pipelines ETL, développement LLM/RAG, et industrialisation (CI/CD, cloud).
+Je conçois des solutions IA de bout en bout : assistants et pipelines LLM/RAG, agents et connecteurs (MCP), automatisation de workflows — avec le socle data et l'industrialisation derrière (ETL, cloud, Docker, CI/CD).
 
-- 🔭 Chaîne data complète — ETL & infra (BigQuery, Airflow), LLM/RAG (OpenAI, Anthropic, Mistral), automatisation (n8n, Make), dataviz (Looker, Metabase, Power BI)
+- 🤖 IA appliquée — RAG, embeddings, bases vectorielles, LLM (OpenAI, Anthropic, Mistral), agents & MCP
+- ⚙️ Automatisation — n8n, Make, Zapier ; du PoC à la prod (Docker, GitHub Actions)
+- 🗄️ Data — ETL & infra (BigQuery, Airflow), dataviz (Looker, Metabase, Power BI)
 - 🎓 MSc Data Engineering & Applied AI — DSTI
 - 📫 meftah.lya@gmail.com
 
 ### Projets en vedette
 
-- **[project-etl-meftah-lydia-dsti](https://github.com/Lydia-meftah/project-etl-meftah-lydia-dsti)** — Pipeline ETL production-style (raw CSV → star schema) avec tests qualité
-- **[LONG-summary-doc](https://github.com/Lydia-meftah/LONG-summary-doc)** — Résumé de documents longs (juridique / financier) via LLM, méthode map-reduce
-- **[Arcane-DevOps-Project](https://github.com/Lydia-meftah/Arcane-DevOps-Project)** — App conteneurisée (CRUD, tests, CI/CD GitHub Actions)
-- **[data-eng-portfolio](https://github.com/Lydia-meftah/data-eng-portfolio)** — Portfolio data engineering
+- **[rag-laposte-qa](https://github.com/Lydia-meftah/rag-laposte-qa)** — RAG de questions-réponses sur documents publics : FAISS, réponses sourcées, bascule modèle local / Azure OpenAI, IaC + CI/CD. [Démo en ligne](https://huggingface.co/spaces/lylyze/rag-laposte-qa).
+- **[traduction-manga-ia](https://github.com/Lydia-meftah/traduction-manga-ia)** — pipeline multi-modèles (détection, OCR, inpainting LaMa, dispatcher LLM) pour traduire manga/webtoon. Un projet perso où j'aime tester de nouvelles briques.
+- **[Arcane-DevOps-Project](https://github.com/Lydia-meftah/Arcane-DevOps-Project)** — application conteneurisée : CRUD, tests, CI/CD GitHub Actions.
+- **[LONG-summary-doc](https://github.com/Lydia-meftah/LONG-summary-doc)** — résumé de documents longs (juridique / financier) via LLM, méthode map-reduce.
+- **[project-etl-meftah-lydia-dsti](https://github.com/Lydia-meftah/project-etl-meftah-lydia-dsti)** — pipeline ETL production-style (raw CSV vers star schema) avec tests qualité.
 
 ### Stack
 
-`Python` · `SQL` · `pandas` · `Airflow` · `BigQuery` · `Docker` · `GitHub Actions` · `OpenAI` · `Anthropic` · `Mistral` · `RAG`
+Python · SQL · RAG / embeddings · FAISS · OpenAI · Anthropic · Mistral · n8n / Make · Docker · GitHub Actions · Airflow · BigQuery
